@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Hydration is Key",
+    "tip": "Drink at least 8 glasses of water daily to maintain energy and keep your skin glowing.",
+    "category": "Nutrition"
+  },
+  {
+    "id": 2,
+    "title": "Rest for Recovery",
+    "tip": "Aim for 7-9 hours of quality sleep to help your body repair and recharge.",
+    "category": "Lifestyle"
+  },
+  {
+    "id": 3,
+    "title": "Move Your Body",
+    "tip": "Just 30 minutes of walking can improve your cardiovascular health and mood.",
+    "category": "Exercise"
+  },
+  {
+    "id": 4,
+    "title": "Mindful Eating",
+    "tip": "Eat slowly and listen to your hunger cues to prevent overeating and enjoy your food.",
+    "category": "Nutrition"
+  },
+  {
+    "id": 5,
+    "title": "Screen Break",
+    "tip": "Follow the 20-20-20 rule: every 20 minutes, look at something 20 feet away for 20 seconds.",
+    "category": "Wellness"
+  }
+]
